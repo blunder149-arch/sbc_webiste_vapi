@@ -1,0 +1,186 @@
+[
+    {
+        "id": 25,
+        "category_id": 2,
+        "category_name": "Threads",
+        "name": "Threadlon Bag Closer Threads",
+        "image": "222192838_THREADLON.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 24,
+        "category_id": 9,
+        "category_name": "Conveyor Bag Closing System",
+        "name": "SLAT Conveyor for Sewing Machine Model no. Revo-03",
+        "image": "631627890_4.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 23,
+        "category_id": 9,
+        "category_name": "Conveyor Bag Closing System",
+        "name": "Heavy Duty Bag Closing Machine Series",
+        "image": "201741110_5.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 22,
+        "category_id": 1,
+        "category_name": "Bag Closer Machine",
+        "name": "Piece End Joining Sewing Machine DA-TEX",
+        "image": "558168779_3.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 20,
+        "category_id": 4,
+        "category_name": "Bag Closer Machine Spare Parts",
+        "name": "Integral clutch motor",
+        "image": "971035037_1.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 19,
+        "category_id": 2,
+        "category_name": "Threads",
+        "name": "Balaji Sewing Threads \u2013 Premium & Polyester",
+        "image": "986479640_2.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 18,
+        "category_id": 3,
+        "category_name": "Armstitch Machine",
+        "name": "502 HD\/JHD Armstitch Sewing Machine",
+        "image": "882541232_502-HD-Armstrong-Sewing-Machine.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 17,
+        "category_id": 5,
+        "category_name": "Overlock Piece Joining Machine",
+        "name": "Revo Overlock Piece Joining Machine",
+        "image": "111979166_Revo-Overlock-Piece-Joining-Machine.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 16,
+        "category_id": 1,
+        "category_name": "Bag Closer Machine",
+        "name": "Revo NP 32 Heavy Duty Bag Closer Machine",
+        "image": "266872829_Revo-NP-32-Heavy-Duty-Bag-Closer-Machine.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 14,
+        "category_id": 4,
+        "category_name": "Bag Closer Machine Spare Parts",
+        "name": "Needles For Bag Closer Machine",
+        "image": "957709418_Needles-For-Bag-Closer-Machine.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 13,
+        "category_id": 4,
+        "category_name": "Bag Closer Machine Spare Parts",
+        "name": "Bag Closer Machine Knives",
+        "image": "438856336_Bag-Closer-Machine-Knives.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 12,
+        "category_id": 4,
+        "category_name": "Bag Closer Machine Spare Parts",
+        "name": "Bag Closer Machine Needle Plate",
+        "image": "417995876_Bag-Closer-Machine-Needle-Plate.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 11,
+        "category_id": 4,
+        "category_name": "Bag Closer Machine Spare Parts",
+        "name": "Spring Balancer",
+        "image": "228081597_Spring-Balancer.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 10,
+        "category_id": 4,
+        "category_name": "Bag Closer Machine Spare Parts",
+        "name": "Bag Closer Machine Looper",
+        "image": "696668836_Bag-Closer-Machine-Looper.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 9,
+        "category_id": 4,
+        "category_name": "Bag Closer Machine Spare Parts",
+        "name": "Bag Machine Close Hook",
+        "image": "350260416_Bag-Machine-Close-Hook.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 8,
+        "category_id": 2,
+        "category_name": "Threads",
+        "name": "Multifilament Color Thread",
+        "image": "307481553_Multifilament-Color-Thread.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 7,
+        "category_id": 2,
+        "category_name": "Threads",
+        "name": "Jumbo PP Color Thread",
+        "image": "968912760_Jumbo-PP-Color-Thread.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 6,
+        "category_id": 2,
+        "category_name": "Threads",
+        "name": "Garlon Bag Stitching Thread",
+        "image": "450439453_Garlon-Color-Sewing-Thread.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 5,
+        "category_id": 1,
+        "category_name": "Bag Closer Machine",
+        "name": "Revo DA Bag Closer Machine",
+        "image": "199300130_Revo-DA-Bag-Closer-Machine.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 4,
+        "category_id": 1,
+        "category_name": "Bag Closer Machine",
+        "name": "Revo DAD Double Stitch Bag Closer Machine",
+        "image": "248128255_Revo-DAD-Bag-Close-Machine.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 3,
+        "category_id": 1,
+        "category_name": "Bag Closer Machine",
+        "name": "LPI DA Bag Closer Single Stitch Machine",
+        "image": "111223370_LPI-DA.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 2,
+        "category_id": 1,
+        "category_name": "Bag Closer Machine",
+        "name": "APL Portable Bag Closer Single Needle Machine",
+        "image": "643771701_APL-Portable-Bag-Closer-machine.jpg",
+        "status": "Active"
+    },
+    {
+        "id": 1,
+        "category_id": 1,
+        "category_name": "Bag Closer Machine",
+        "name": "LPI DE DA Bag Closer Double Stitch Machine",
+        "image": "481739561_LPI-DA-Bag-Closer-Machine.jpg",
+        "status": "Active"
+    }
+]

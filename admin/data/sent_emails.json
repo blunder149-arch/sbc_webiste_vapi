@@ -1,0 +1,122 @@
+[
+    {
+        "id": "MAIL-6a9c097305ea7",
+        "to": "info@glrenterprises.ac.in",
+        "customer": "hey",
+        "email": "sdadsd@h.com",
+        "phone": "9016750604",
+        "product": "SS PFA Lined Ball Valve",
+        "message": "Inquiry for SS PFA Lined Ball Valve",
+        "subject": "\ud83d\udea8 New Web Inquiry: SS PFA Lined Ball Valve from hey",
+        "timestamp": "2026-09-05 14:22:11",
+        "status": "Logged (SMTP Auth Pending)"
+    },
+    {
+        "id": "MAIL-6a98027fe97af",
+        "to": "info@glrenterprises.ac.in",
+        "customer": "asd",
+        "email": "sa@sd.com",
+        "phone": "13`3`13`13`1311",
+        "product": "Sight Glass",
+        "message": "ad",
+        "subject": "\ud83d\udea8 New Web Inquiry: Sight Glass from asd",
+        "timestamp": "2026-09-02 13:03:27",
+        "status": "Logged (SMTP Auth Pending)"
+    },
+    {
+        "id": "MAIL-6a9801f575bf7",
+        "to": "info@glrenterprises.ac.in",
+        "customer": "asd",
+        "email": "sa@sd.com",
+        "phone": "13`3`13`13`1311",
+        "product": "Sight Glass",
+        "message": "ad",
+        "subject": "\ud83d\udea8 New Web Inquiry: Sight Glass from asd",
+        "timestamp": "2026-09-02 13:01:09",
+        "status": "Logged (SMTP Auth Pending)"
+    },
+    {
+        "id": "MAIL-6a9800c550aba",
+        "to": "info@glrenterprises.ac.in",
+        "customer": "agshd",
+        "email": "sg@hg.com",
+        "phone": "569876543",
+        "product": "sdasd",
+        "message": "Inquiry for PTFE\/PFA Lined Flush Bottom Tank Valve",
+        "subject": "\ud83d\udea8 New Web Inquiry: sdasd from agshd",
+        "timestamp": "2026-09-02 12:56:05",
+        "status": "Logged (SMTP Auth Pending)"
+    },
+    {
+        "id": "MAIL-6a9800a8a2ba8",
+        "to": "info@glrenterprises.ac.in",
+        "customer": "ROJO",
+        "email": "rojo@gmail.com",
+        "phone": "1234567890",
+        "product": "PTFE\/PFA Lined Flush Bottom Tank Valve",
+        "message": "Inquiry for PTFE\/PFA Lined Flush Bottom Tank Valve",
+        "subject": "\ud83d\udea8 New Web Inquiry: PTFE\/PFA Lined Flush Bottom Tank Valve from ROJO",
+        "timestamp": "2026-09-02 12:55:36",
+        "status": "Logged (SMTP Auth Pending)"
+    },
+    {
+        "id": "MAIL-6a98007c996c9",
+        "to": "info@glrenterprises.ac.in",
+        "customer": "RORO",
+        "email": "test@gmail.com",
+        "phone": "1234567890",
+        "product": "Full View SS PFA Lined Sight Glass Indicator",
+        "message": "Inquiry for Full View SS PFA Lined Sight Glass Indicator",
+        "subject": "\ud83d\udea8 New Web Inquiry: Full View SS PFA Lined Sight Glass Indicator from RORO",
+        "timestamp": "2026-09-02 12:54:52",
+        "status": "Logged (SMTP Auth Pending)"
+    },
+    {
+        "id": "MAIL-6a96c6607ab9c",
+        "to": "info@glrenterprises.ac.in",
+        "customer": "test",
+        "email": "test@gmail.com",
+        "phone": "1234567890",
+        "product": "Full View SS PFA Lined Sight Glass Indicator",
+        "message": "Inquiry for Full View SS PFA Lined Sight Glass Indicator",
+        "subject": "\ud83d\udea8 New Web Inquiry: Full View SS PFA Lined Sight Glass Indicator from test",
+        "timestamp": "2026-09-01 14:34:40",
+        "status": "Logged (SMTP Auth Pending)"
+    },
+    {
+        "id": "MAIL-6a96c08c520ce",
+        "to": "info@glrenterprises.ac.in",
+        "customer": "RORO",
+        "email": "POJO@g.com",
+        "phone": "NAN",
+        "product": "SS PFA Lined Ball Valve",
+        "message": "Inquiry for SS PFA Lined Ball Valve",
+        "subject": "\ud83d\udea8 New Web Inquiry: SS PFA Lined Ball Valve from RORO",
+        "timestamp": "2026-09-01 14:09:48",
+        "status": "Logged (SMTP Auth Pending)"
+    },
+    {
+        "id": "MAIL-6a968337b8d71",
+        "to": "blunder@gmail.com",
+        "customer": "demo",
+        "email": "demo@gmail.com",
+        "phone": "1234567890",
+        "product": "Chemical Industry Valves",
+        "message": "Enquiry regarding Product: Chemical Industry Valves.\r\n\r\n[Add any additional specifications, sizes, quantities, or notes here...]",
+        "subject": "\ud83d\udea8 New Web Inquiry: Chemical Industry Valves from demo",
+        "timestamp": "2026-09-01 09:48:07",
+        "status": "Logged (SMTP Auth Pending)"
+    },
+    {
+        "id": "MAIL-6a968194c23c3",
+        "to": "info@glrenterprises.com",
+        "customer": "demo",
+        "email": "demo@gmail.com",
+        "phone": "1234567890",
+        "product": "Chemical Industry Valves",
+        "message": "Enquiry regarding Product: Chemical Industry Valves.\r\n\r\n[Add any additional specifications, sizes, quantities, or notes here...]",
+        "subject": "\ud83d\udea8 New Web Inquiry: Chemical Industry Valves from demo",
+        "timestamp": "2026-09-01 09:41:08",
+        "status": "Logged (SMTP Auth Pending)"
+    }
+]

@@ -1,0 +1,8 @@
+{
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "smtp_secure": "tls",
+    "smtp_user": "glrenterprises.vapi@gmail.com",
+    "smtp_pass": "",
+    "company_name": "GLR Enterprise"
+}

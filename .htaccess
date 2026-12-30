@@ -1,0 +1,17 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+Options -Indexes
+
+# Do not rewrite if request is an existing physical file or directory
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# SEO Friendly Category URLs (e.g. /sbc/products/bag-closer-machine -> products.php?slug=bag-closer-machine)
+RewriteRule ^products/([a-zA-Z0-9\-]+)/?$ products.php?slug=$1 [L,QSA]
+
+# Route clean URLs (e.g. /sbc/about-us -> /sbc/about-us.php)
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+?)/?$ $1.php [L,QSA]
+</IfModule>

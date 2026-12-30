@@ -1,0 +1,14 @@
+[
+    {
+        "id": "ENQ-0001",
+        "raw_id": 1,
+        "name": "demo",
+        "company": "",
+        "email": "info@glrenterprises.com",
+        "phone": "+91 8045908124",
+        "product": "Threads",
+        "message": "heloooooooo\r\n\nAddress: xyz",
+        "date": "2026-12-29 15:31",
+        "status": "Resolved"
+    }
+]

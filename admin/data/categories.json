@@ -1,0 +1,101 @@
+[
+    {
+        "id": 1,
+        "name": "Ball Valve",
+        "slug": "ball-valve",
+        "status": "Active",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+    },
+    {
+        "id": 2,
+        "name": "Sight Glass",
+        "slug": "sight-glass",
+        "status": "Active",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+    },
+    {
+        "id": 3,
+        "name": "Lined Valves",
+        "slug": "lined-valves",
+        "status": "Active",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+    },
+    {
+        "id": 4,
+        "name": "Manhole Bush Elevation",
+        "slug": "manhole-bush-elevation",
+        "status": "Active",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+    },
+    {
+        "id": 5,
+        "name": "Lined Tees",
+        "slug": "lined-tees",
+        "status": "Active",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+    },
+    {
+        "id": 6,
+        "name": "Reducing Flanges",
+        "slug": "reducing-flanges",
+        "status": "Active",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+    },
+    {
+        "id": 7,
+        "name": "Manhole Covers",
+        "slug": "manhole-covers",
+        "status": "Active",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+    },
+    {
+        "id": 8,
+        "name": "Diaphragm Valve",
+        "slug": "diaphragm-valve",
+        "status": "Active",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+    },
+    {
+        "id": 9,
+        "name": "Lined Reducer",
+        "slug": "lined-reducer",
+        "status": "Active",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+    },
+    {
+        "id": 10,
+        "name": "Butterfly Valve",
+        "slug": "butterfly-valve",
+        "status": "Active",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+    },
+    {
+        "id": 22,
+        "name": "MS GLR SPARES",
+        "slug": "ms-glr-spares",
+        "status": "Active",
+        "meta_title": "",
+        "meta_description": "",
+        "meta_keywords": ""
+    }
+]
