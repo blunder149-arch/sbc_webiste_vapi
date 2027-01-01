@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /dbc/
+Disallow: /db/
+
+Sitemap: https://www.shreebalajicorps.com/sitemap.xml

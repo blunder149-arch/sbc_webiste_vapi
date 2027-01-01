@@ -1,101 +1,44 @@
 [
     {
         "id": 1,
-        "name": "Ball Valve",
-        "slug": "ball-valve",
+        "name": "Bag Closer Machine",
         "status": "Active",
-        "meta_title": "",
-        "meta_description": "",
-        "meta_keywords": ""
+        "image": "713358601_LPI-DE-DA-Bag-Closer-machine.jpg"
     },
     {
         "id": 2,
-        "name": "Sight Glass",
-        "slug": "sight-glass",
+        "name": "Threads",
         "status": "Active",
-        "meta_title": "",
-        "meta_description": "",
-        "meta_keywords": ""
+        "image": "409185113_Garlon-Color-Sewing-Thread.jpg"
     },
     {
         "id": 3,
-        "name": "Lined Valves",
-        "slug": "lined-valves",
+        "name": "Armstitch Machine",
         "status": "Active",
-        "meta_title": "",
-        "meta_description": "",
-        "meta_keywords": ""
+        "image": "580381732_502-HD-Armstrong-Sewing-Machine.jpg"
     },
     {
         "id": 4,
-        "name": "Manhole Bush Elevation",
-        "slug": "manhole-bush-elevation",
+        "name": "Bag Closer Machine Spare Parts",
         "status": "Active",
-        "meta_title": "",
-        "meta_description": "",
-        "meta_keywords": ""
+        "image": "181037654_Bag-Machine-Close-Hook.jpg"
     },
     {
         "id": 5,
-        "name": "Lined Tees",
-        "slug": "lined-tees",
+        "name": "Overlock Piece Joining Machine",
         "status": "Active",
-        "meta_title": "",
-        "meta_description": "",
-        "meta_keywords": ""
-    },
-    {
-        "id": 6,
-        "name": "Reducing Flanges",
-        "slug": "reducing-flanges",
-        "status": "Active",
-        "meta_title": "",
-        "meta_description": "",
-        "meta_keywords": ""
-    },
-    {
-        "id": 7,
-        "name": "Manhole Covers",
-        "slug": "manhole-covers",
-        "status": "Active",
-        "meta_title": "",
-        "meta_description": "",
-        "meta_keywords": ""
-    },
-    {
-        "id": 8,
-        "name": "Diaphragm Valve",
-        "slug": "diaphragm-valve",
-        "status": "Active",
-        "meta_title": "",
-        "meta_description": "",
-        "meta_keywords": ""
+        "image": "354129294_Revo-Overlock-Piece-Joining-Machine.jpg"
     },
     {
         "id": 9,
-        "name": "Lined Reducer",
-        "slug": "lined-reducer",
+        "name": "Conveyor Bag Closing System",
         "status": "Active",
-        "meta_title": "",
-        "meta_description": "",
-        "meta_keywords": ""
+        "image": "335361235_5.jpg"
     },
     {
         "id": 10,
-        "name": "Butterfly Valve",
-        "slug": "butterfly-valve",
+        "name": "Hand Sealing Machine",
         "status": "Active",
-        "meta_title": "",
-        "meta_description": "",
-        "meta_keywords": ""
-    },
-    {
-        "id": 22,
-        "name": "MS GLR SPARES",
-        "slug": "ms-glr-spares",
-        "status": "Active",
-        "meta_title": "",
-        "meta_description": "",
-        "meta_keywords": ""
+        "image": ""
     }
 ]

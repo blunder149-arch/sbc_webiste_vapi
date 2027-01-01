@@ -1,4 +1,5 @@
 <?php require('top.php') ?>
+<h1 class="sr-only">Shree Balaji Corporation, Vapi - Wholesale Trader of Bag Closer Machines, Garlon Threads &amp; Spare Parts</h1>
 <!-- END REVOLUTION SLIDER -->
 <div id="rev_slider_5_1_wrapper" class="rev_slider_wrapper fullwidthbanner-container slide-overlay"
 	data-alias="classic4export" data-source="gallery">
@@ -15,8 +16,8 @@
 				data-masterspeed="default" data-rotate="0" data-saveperformance="off" data-title="Slide" data-param1=""
 				data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8=""
 				data-param9="" data-param10="" data-description=""
-				onclick="window.location.href='https://shreebalajicorps.com/products/bag-closer-machine';">
-				<img src="images/slides/11.jpg" alt="" title="slider-mainbg-001" data-bgposition="center center"
+				onclick="window.location.href='products/bag-closer-machine';">
+				<img src="images/slides/11.jpg" alt="Bag Closer Machine - Shree Balaji Corporation" title="slider-mainbg-001" data-bgposition="center center"
 					data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina>
 			</li>
 			<li data-index="rs-2" data-transition="slotslide-horizontal" data-slotamount="default"
@@ -24,8 +25,8 @@
 				data-masterspeed="default" data-rotate="0" data-saveperformance="off" data-title="Slide" data-param1=""
 				data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8=""
 				data-param9="" data-param10=""
-				onclick="window.location.href='https://shreebalajicorps.com/products/bag-closer-machine';">
-				<img src="images/slides/12.jpg" alt="" title="slider-mainbg-002" data-bgposition="center center"
+				onclick="window.location.href='products/bag-closer-machine';">
+				<img src="images/slides/12.jpg" alt="Portable Bag Closer Machine - Shree Balaji Corporation" title="slider-mainbg-002" data-bgposition="center center"
 					data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina />
 			</li>
 			<li data-index="rs-2" data-transition="slotslide-horizontal" data-slotamount="default"
@@ -33,8 +34,8 @@
 				data-masterspeed="default" data-rotate="0" data-saveperformance="off" data-title="Slide" data-param1=""
 				data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8=""
 				data-param9="" data-param10=""
-				onclick="window.location.href='https://shreebalajicorps.com/products/conveyor-bag-closing-system';">
-				<img src="images/slides/13.jpg" alt="" title="slider-mainbg-002" data-bgposition="center center"
+				onclick="window.location.href='products/conveyor-bag-closing-system';">
+				<img src="images/slides/13.jpg" alt="Conveyor Bag Closing System - Shree Balaji Corporation" title="slider-mainbg-002" data-bgposition="center center"
 					data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina />
 			</li>
 			<li data-index="rs-2" data-transition="slotslide-horizontal" data-slotamount="default"
@@ -42,8 +43,8 @@
 				data-masterspeed="default" data-rotate="0" data-saveperformance="off" data-title="Slide" data-param1=""
 				data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8=""
 				data-param9="" data-param10=""
-				onclick="window.location.href='https://shreebalajicorps.com/products/conveyor-bag-closing-system';">
-				<img src="images/slides/14.jpg" alt="" title="slider-mainbg-002" data-bgposition="center center"
+				onclick="window.location.href='products/conveyor-bag-closing-system';">
+				<img src="images/slides/14.jpg" alt="Heavy Duty Bag Stitching Machine - Shree Balaji Corporation" title="slider-mainbg-002" data-bgposition="center center"
 					data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina />
 			</li>
 			<li data-index="rs-2" data-transition="slotslide-horizontal" data-slotamount="default"
@@ -51,7 +52,7 @@
 				data-masterspeed="default" data-rotate="0" data-saveperformance="off" data-title="Slide" data-param1=""
 				data-param2="" data-param3="" data-param4="" data-param5="" data-param6="" data-param7="" data-param8=""
 				data-param9="" data-param10="" data-description="">
-				<img src="images/slides/15.jpg" alt="" title="slider-mainbg-002" data-bgposition="center center"
+				<img src="images/slides/15.jpg" alt="Industrial Sewing & Bag Closing Solutions - Shree Balaji Corporation" title="slider-mainbg-002" data-bgposition="center center"
 					data-bgfit="cover" data-bgrepeat="no-repeat" class="rev-slidebg" data-no-retina />
 			</li>
 		</ul>
@@ -92,8 +93,8 @@
 						<div class="featured-imagebox featured-imagebox-portfolio style2">
 							<!-- featured-thumbnail -->
 							<div class="featured-thumbnail">
-								<img class="img-fluid" src="<?php echo PRODUCT_IMAGE_SITE_PATH . $list['image']; ?>"
-									alt="image" />
+								<img class="img-fluid" loading="lazy" src="<?php echo PRODUCT_IMAGE_SITE_PATH . $list['image']; ?>"
+									alt="<?php echo htmlspecialchars($list['categories'], ENT_QUOTES, 'UTF-8'); ?>" />
 							</div>
 							<!-- featured-thumbnail end-->
 							<!-- cmt-box-view-overlay -->
@@ -350,7 +351,7 @@
 						</div>
 						<div class="layer-content"></div>
 					</div>
-					<img src="images/bg-image/col-bgimage-11.jpg" class="cmt-equal-height-image" alt="bg-image">
+					<img src="images/bg-image/col-bgimage-11.jpg" loading="lazy" class="cmt-equal-height-image" alt="Shree Balaji Corporation Industrial Facility">
 					<!-- col-bg-img-eleven end -->
 				</div>
 			</div>
@@ -384,7 +385,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/threalon-logo.jpg" alt="Threalon-logo" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/threalon-logo.jpg" alt="Threadlon Threads" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -402,7 +403,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/revo-logo.jpg" alt="revo-logo" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/revo-logo.jpg" alt="Revo Bag Closer Machine" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -420,7 +421,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/lpi-logo.jpg" alt="LPI-logo" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/lpi-logo.jpg" alt="LPI Bag Closer Machine" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -438,7 +439,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/grlon-logo.jpg" alt="image" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/grlon-logo.jpg" alt="Garlon Bag Stitching Threads" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -456,7 +457,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/arm-stitch.jpg" alt="image" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/arm-stitch.jpg" alt="Armstitch Sewing Machine" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -503,7 +504,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/c1.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/c1.png" alt="Plastiblends India Ltd." />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -521,7 +522,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/c2.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/c2.png" alt="Prince Pipes" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -539,7 +540,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/c10.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/c10.png" alt="Aarti Industries" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -557,7 +558,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/C4.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/C4.png" alt="Rolliflex Cables" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -576,7 +577,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/c12.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/c12.png" alt="Aloke Rub Plast Pvt. Ltd." />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -594,7 +595,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/c3.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/c3.png" alt="Shree Balaji Corporation Client" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -613,7 +614,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/c5.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/c5.png" alt="Shree Balaji Corporation Client" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -631,7 +632,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/c6.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/c6.png" alt="Shree Balaji Corporation Client" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -649,7 +650,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/c7.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/c7.png" alt="Shree Balaji Corporation Client" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -667,7 +668,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/c8.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/c8.png" alt="Shree Balaji Corporation Client" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -686,7 +687,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/C9.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/C9.png" alt="Shree Balaji Corporation Client" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>
@@ -704,7 +705,7 @@
 					<div class="featured-imagebox style2">
 						<!-- featured-thumbnail -->
 						<div class="featured-thumbnail">
-							<img class="img-fluid" src="images/a-img/c11.png" alt="" />
+							<img class="img-fluid" loading="lazy" src="images/a-img/c11.png" alt="Shree Balaji Corporation Client" />
 							<div class=""><!-- cmt-box-view-overlay --></div>
 							<!-- featured-thumbnail end-->
 						</div>

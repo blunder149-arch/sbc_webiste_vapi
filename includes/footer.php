@@ -36,15 +36,15 @@
                         <h3 class="widget-title">Useful Links</h3>
                         <ul id="menu-footer-services">
                             <li><a href="index">Home</a></li>
-                            <li><a href="#">Bag Closer Machine</a></li>
+                            <li><a href="products/bag-closer-machine">Bag Closer Machine</a></li>
                             <li><a href="about-us">About Us</a></li>
-                            <li><a href="#">Garlon Threads</a></li>
-                            <li><a href="contact-us">Conatct Us</a></li>
-                            <li><a href="#">Armstrong Machine</a></li>
+                            <li><a href="products/threads">Garlon Threads</a></li>
+                            <li><a href="contact-us">Contact Us</a></li>
+                            <li><a href="products/armstitch-machine">Armstrong Machine</a></li>
                             <li><a href="our-services">Machine Repairing</a></li>
-                            <li><a href="#">Machine Spare Parts</a></li>
+                            <li><a href="products/bag-closer-machine-spare-parts">Machine Spare Parts</a></li>
                             <li><a style="font-size: 13px;" href="our-services">Machine Maintenance</a></li>
-                            <li><a style="font-size: 12px;" href="#">Overlock Joining Machine</a></li>
+                            <li><a style="font-size: 12px;" href="products/overlock-piece-joining-machine">Overlock Joining Machine</a></li>
                         </ul>
                     </div>
                 </div>
@@ -86,22 +86,6 @@
                         class="icon-heart heart"></i>&nbsp;by <a href="#"><b>Next Designer</b></a>.
                 </div>
                 <div class="col-md-4 cmt-footer2-right">
-                    <div class="social-icons">
-                        <ul class="list-inline">
-                            <li>
-                                <a href="#"><i class="ti ti-facebook" aria-hidden="true"></i></a>
-                            </li>
-                            <li>
-                                <a href="#"><i class="ti ti-linkedin" aria-hidden="true"></i></a>
-                            </li>
-                            <li>
-                                <a href="#"><i class="ti ti-twitter" aria-hidden="true"></i></a>
-                            </li>
-                            <li>
-                                <a href="#"><i class="ti ti-google" aria-hidden="true"></i></a>
-                            </li>
-                        </ul>
-                    </div>
                 </div>
             </div>
         </div>

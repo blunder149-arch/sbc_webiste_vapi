@@ -39,7 +39,7 @@
 					<div class="featured-imagebox featured-imagebox-post top-image style2 box-shadow mb-30">
 						<div class="featured-thumbnail">
 							<!-- featured-image -->
-							<img class="img-fluid" src="<?php echo PRODUCT_IMAGE_SITE_PATH.$list['image']; ?>" alt="" />
+							<img class="img-fluid" loading="lazy" src="<?php echo PRODUCT_IMAGE_SITE_PATH.$list['image']; ?>" alt="<?php echo htmlspecialchars($list['categories'], ENT_QUOTES, 'UTF-8'); ?>" />
 						</div>
 						<div class="featured-content text-left box-shadow">
 							<!-- featured-content -->

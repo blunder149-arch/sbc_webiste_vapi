@@ -67,4 +67,13 @@ function ensure_sbc_admin_schema($conn)
         `created_at` datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
         PRIMARY KEY (`id`)
     ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+
+    // Ensure categories table has SEO meta columns
+    $cat_cols = ['meta_title' => 'VARCHAR(255) DEFAULT ""', 'meta_desc' => 'TEXT', 'meta_keyword' => 'TEXT'];
+    foreach ($cat_cols as $col_name => $col_def) {
+        $chk = @$conn->query("SHOW COLUMNS FROM `categories` LIKE '$col_name'");
+        if ($chk && $chk->num_rows === 0) {
+            @$conn->query("ALTER TABLE `categories` ADD COLUMN `$col_name` $col_def");
+        }
+    }
 }

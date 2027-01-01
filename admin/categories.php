@@ -35,11 +35,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($action === 'add_category') {
         $name = trim($_POST['name'] ?? '');
         $status = intval($_POST['status'] ?? 1);
+        $meta_title = trim($_POST['meta_title'] ?? '');
+        $meta_desc = trim($_POST['meta_desc'] ?? '');
+        $meta_keyword = trim($_POST['meta_keyword'] ?? '');
         $image = upload_category_image('category_image');
 
         if (!empty($name)) {
-            $stmt = $conn->prepare("INSERT INTO categories (categories, status, image) VALUES (?, ?, ?)");
-            $stmt->bind_param("sis", $name, $status, $image);
+            $stmt = $conn->prepare("INSERT INTO categories (categories, status, image, meta_title, meta_desc, meta_keyword) VALUES (?, ?, ?, ?, ?, ?)");
+            $stmt->bind_param("sissss", $name, $status, $image, $meta_title, $meta_desc, $meta_keyword);
             if ($stmt->execute()) {
                 sync_categories_json($conn);
                 header("Location: categories?msg=added");
@@ -56,15 +59,23 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $id = intval($_POST['id'] ?? 0);
         $name = trim($_POST['name'] ?? '');
         $status = intval($_POST['status'] ?? 1);
+        $meta_title = trim($_POST['meta_title'] ?? '');
+        $meta_desc = trim($_POST['meta_desc'] ?? '');
+        $meta_keyword = trim($_POST['meta_keyword'] ?? '');
+        $remove_image = isset($_POST['remove_category_image']) && $_POST['remove_category_image'] === '1';
         $new_image = upload_category_image('category_image');
 
         if ($id > 0 && !empty($name)) {
             if (!empty($new_image)) {
-                $stmt = $conn->prepare("UPDATE categories SET categories = ?, status = ?, image = ? WHERE id = ?");
-                $stmt->bind_param("sisi", $name, $status, $new_image, $id);
+                $stmt = $conn->prepare("UPDATE categories SET categories = ?, status = ?, image = ?, meta_title = ?, meta_desc = ?, meta_keyword = ? WHERE id = ?");
+                $stmt->bind_param("sissssi", $name, $status, $new_image, $meta_title, $meta_desc, $meta_keyword, $id);
+            } elseif ($remove_image) {
+                $empty_img = '';
+                $stmt = $conn->prepare("UPDATE categories SET categories = ?, status = ?, image = ?, meta_title = ?, meta_desc = ?, meta_keyword = ? WHERE id = ?");
+                $stmt->bind_param("sissssi", $name, $status, $empty_img, $meta_title, $meta_desc, $meta_keyword, $id);
             } else {
-                $stmt = $conn->prepare("UPDATE categories SET categories = ?, status = ? WHERE id = ?");
-                $stmt->bind_param("sii", $name, $status, $id);
+                $stmt = $conn->prepare("UPDATE categories SET categories = ?, status = ?, meta_title = ?, meta_desc = ?, meta_keyword = ? WHERE id = ?");
+                $stmt->bind_param("sisssi", $name, $status, $meta_title, $meta_desc, $meta_keyword, $id);
             }
             if ($stmt->execute()) {
                 sync_categories_json($conn);
@@ -114,7 +125,10 @@ if ($cat_res) {
             'id' => intval($row['id']),
             'name' => $row['categories'],
             'status' => intval($row['status']),
-            'image' => $row['image'] ?? ''
+            'image' => $row['image'] ?? '',
+            'meta_title' => $row['meta_title'] ?? '',
+            'meta_desc' => $row['meta_desc'] ?? '',
+            'meta_keyword' => $row['meta_keyword'] ?? ''
         ];
     }
 }
@@ -228,6 +242,10 @@ require_once 'includes/topbar.php';
                                                     data-id="<?php echo $cat['id']; ?>"
                                                     data-name="<?php echo htmlspecialchars($cat['name']); ?>"
                                                     data-status="<?php echo $cat['status']; ?>"
+                                                    data-image="<?php echo htmlspecialchars($cat['image'] ?? ''); ?>"
+                                                    data-meta-title="<?php echo htmlspecialchars($cat['meta_title'] ?? ''); ?>"
+                                                    data-meta-desc="<?php echo htmlspecialchars($cat['meta_desc'] ?? ''); ?>"
+                                                    data-meta-keyword="<?php echo htmlspecialchars($cat['meta_keyword'] ?? ''); ?>"
                                                     onclick="editCategory(this)">
                                                 <i class="fa-solid fa-pen-to-square me-1"></i> Edit
                                             </button>
@@ -288,6 +306,20 @@ require_once 'includes/topbar.php';
                             <option value="0">Inactive</option>
                         </select>
                     </div>
+                    <hr class="my-3" style="border-color: #e2e8f0;">
+                    <h6 class="fw-bold text-dark mb-3" style="font-size: 15px;"><i class="fa-solid fa-globe text-danger me-2"></i> SEO Meta Details (Optional)</h6>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold text-secondary" style="font-size: 13.5px;">Meta Title</label>
+                        <input type="text" name="meta_title" class="form-control" placeholder="e.g. Bag Closer Machine | Shree Balaji Corporation, Vapi" style="font-size: 14.5px; border-radius: 8px;">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold text-secondary" style="font-size: 13.5px;">Meta Description</label>
+                        <textarea name="meta_desc" class="form-control" rows="3" placeholder="Brief SEO description of this category..." style="font-size: 14.5px; border-radius: 8px;"></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold text-secondary" style="font-size: 13.5px;">Meta Keywords</label>
+                        <input type="text" name="meta_keyword" class="form-control" placeholder="e.g. Bag Closer Machine, Portable Bag Closer, Vapi" style="font-size: 14.5px; border-radius: 8px;">
+                    </div>
                 </div>
                 <div class="modal-footer border-0 pt-0" style="padding: 0 24px 24px;">
                     <button type="button" class="btn btn-light fw-bold px-4" data-bs-dismiss="modal" style="border-radius: 8px;">Cancel</button>
@@ -318,12 +350,38 @@ require_once 'includes/topbar.php';
                         <label class="form-label fw-bold text-dark" style="font-size: 14px;">Update Category Image (Optional)</label>
                         <input type="file" name="category_image" class="form-control" accept="image/*" style="font-size: 14.5px; border-radius: 8px;">
                     </div>
+                    <div class="mb-3 d-none" id="edit_category_image_box">
+                        <label class="form-label fw-bold text-dark" style="font-size: 14px;">Uploaded Category Image</label>
+                        <div class="d-flex align-items-center justify-content-between p-2 border rounded-3 bg-light">
+                            <img id="edit_category_img_preview" src="" alt="Category Image" style="width: 56px; height: 56px; object-fit: cover; border-radius: 8px; border: 1px solid #cbd5e1;">
+                            <div class="form-check m-0">
+                                <input class="form-check-input" type="checkbox" name="remove_category_image" value="1" id="edit_remove_category_image">
+                                <label class="form-check-label fw-bold text-danger" for="edit_remove_category_image" style="font-size: 14px; cursor: pointer;">
+                                    <i class="fa-solid fa-trash me-1"></i> Remove Image
+                                </label>
+                            </div>
+                        </div>
+                    </div>
                     <div class="mb-3">
                         <label class="form-label fw-bold text-dark" style="font-size: 14px;">Status</label>
                         <select name="status" id="edit_category_status" class="form-select" style="font-size: 15px; border-radius: 8px;">
                             <option value="1">Active</option>
                             <option value="0">Inactive</option>
                         </select>
+                    </div>
+                    <hr class="my-3" style="border-color: #e2e8f0;">
+                    <h6 class="fw-bold text-dark mb-3" style="font-size: 15px;"><i class="fa-solid fa-globe text-danger me-2"></i> SEO Meta Details (Optional)</h6>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold text-secondary" style="font-size: 13.5px;">Meta Title</label>
+                        <input type="text" name="meta_title" id="edit_category_meta_title" class="form-control" placeholder="e.g. Bag Closer Machine | Shree Balaji Corporation, Vapi" style="font-size: 14.5px; border-radius: 8px;">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold text-secondary" style="font-size: 13.5px;">Meta Description</label>
+                        <textarea name="meta_desc" id="edit_category_meta_desc" class="form-control" rows="3" placeholder="Brief SEO description of this category..." style="font-size: 14.5px; border-radius: 8px;"></textarea>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold text-secondary" style="font-size: 13.5px;">Meta Keywords</label>
+                        <input type="text" name="meta_keyword" id="edit_category_meta_keyword" class="form-control" placeholder="e.g. Bag Closer Machine, Portable Bag Closer, Vapi" style="font-size: 14.5px; border-radius: 8px;">
                     </div>
                 </div>
                 <div class="modal-footer border-0 pt-0" style="padding: 0 24px 24px;">
@@ -340,6 +398,22 @@ function editCategory(btn) {
     document.getElementById('edit_category_id').value = btn.getAttribute('data-id');
     document.getElementById('edit_category_name').value = btn.getAttribute('data-name');
     document.getElementById('edit_category_status').value = btn.getAttribute('data-status') || '1';
+    document.getElementById('edit_category_meta_title').value = btn.getAttribute('data-meta-title') || '';
+    document.getElementById('edit_category_meta_desc').value = btn.getAttribute('data-meta-desc') || '';
+    document.getElementById('edit_category_meta_keyword').value = btn.getAttribute('data-meta-keyword') || '';
+
+    const imgName = (btn.getAttribute('data-image') || '').trim();
+    const imgBox = document.getElementById('edit_category_image_box');
+    const imgPreview = document.getElementById('edit_category_img_preview');
+    const removeCb = document.getElementById('edit_remove_category_image');
+    if (removeCb) removeCb.checked = false;
+    if (imgName !== '') {
+        imgPreview.src = '../media/product/' + imgName;
+        imgBox.classList.remove('d-none');
+    } else {
+        imgPreview.src = '';
+        imgBox.classList.add('d-none');
+    }
 }
 
 document.addEventListener("DOMContentLoaded", function () {

@@ -1,7 +1,6 @@
 <?php
 if(isset($_POST['submit']))
 	{
-		/*
 		$g_resp=$_POST['g-recaptcha-response'];
 		$secret="6LddLgMoAAAAAK86dL27HeM6wZecyH-C5-xkUBK7"; // Secret key provided by google
 		$postdata="secret=".$secret."&response=".$g_resp; // we will post the data to the google 
@@ -15,8 +14,6 @@ if(isset($_POST['submit']))
 		curl_close ($ch);
 		
 		if($out->success ==1)
-		*/
-		if(true)
 		{
 			$name = $_POST['name'];
 			$email = $_POST['email'];

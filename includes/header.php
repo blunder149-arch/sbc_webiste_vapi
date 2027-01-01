@@ -9,13 +9,15 @@
                         <li class="list-inline-item font-w-500">Your Trusted 24 Hours Service Provider!</li>
                     </ul>
                     <div class="topbar-btn d-inline-block">
-                        <a href="#" class="cmt-btn btn-inline cmt-btn-size-sm cmt-icon-btn-right">Find Us On Map <i class="ti ti-arrow-right"></i></a>
+                        <a href="#" class="cmt-btn btn-inline cmt-btn-size-sm cmt-icon-btn-right">Find Us On Map <i
+                                class="ti ti-arrow-right"></i></a>
                     </div>
                 </div>
                 <div class="topbar-right text-right">
                     <ul class="top-contact">
                         <li>
-                            <strong class="cmt-textcolor-darkgrey"><i class="fa fa-phone"></i>Talk To Expert :</strong> <a href="#"><span class="tel-no">+91 97690 60466 </span></a>
+                            <strong class="cmt-textcolor-darkgrey"><i class="fa fa-phone"></i>Talk To Expert :</strong>
+                            <a href="#"><span class="tel-no">+91 97690 60466 </span></a>
                         </li>
                         <li>
                             <div class="cmt-social-links-wrapper list-inline">
@@ -89,16 +91,17 @@
                                 <!-- nav end -->
                                 <!-- header-icons -->
                                 <div class="cmt-header-icons">
-                                    
+
                                     <div class="cmt-header-icon cmt-header-search-link">
-									
+
                                         <a href="#" class="sclose"><i class="fa fa-search"></i></a>
                                         <div class="cmt-search-overlay">
                                             <form method="get" class="cmt-site-searchform" action="#">
                                                 <div class="w-search-form-h">
                                                     <div class="w-search-form-row">
                                                         <div class="w-search-input">
-                                                            <input type="search" class="field searchform-s" name="s" placeholder="Type Word Then Enter..." />
+                                                            <input type="search" class="field searchform-s" name="s"
+                                                                placeholder="Type Word Then Enter..." />
                                                             <button type="submit">
                                                                 <i class="ti ti-search"></i>
                                                             </button>

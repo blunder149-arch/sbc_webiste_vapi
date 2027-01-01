@@ -31,7 +31,7 @@
                 <div class="col-lg-5 col-sm-12">
                     <!-- cmt_single_image-wrapper -->
                     <div class="cmt_single_image-wrapper">
-                        <img class="img-fluid" src="images/a-img/bag-closer-machine-repairing-services.jpg" alt="" />
+                        <img class="img-fluid" loading="lazy" src="images/a-img/bag-closer-machine-repairing-services.jpg" alt="Bag Closer Machine Repairing Service in Vapi" />
                     </div>
                     <!-- cmt_single_image-wrapper end -->
                 </div>
@@ -83,7 +83,7 @@
 				<div class="col-lg-5 col-sm-12">
                     <!-- cmt_single_image-wrapper -->
                     <div class="cmt_single_image-wrapper">
-                        <img class="img-fluid" src="images/a-img/bag-closer-machine-mainteinace.jpg" alt="" />
+                        <img class="img-fluid" loading="lazy" src="images/a-img/bag-closer-machine-mainteinace.jpg" alt="Bag Closer Machine Maintenance Service in Vapi" />
                     </div>
                     <!-- cmt_single_image-wrapper end -->
                 </div>

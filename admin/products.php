@@ -224,11 +224,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $meta_keyword = trim($_POST['meta_keyword'] ?? '');
         $status = intval($_POST['status'] ?? 1);
         $best_seller = 0;
+        $remove_image = isset($_POST['remove_product_image']) && $_POST['remove_product_image'] === '1';
 
         if ($id > 0 && !empty($name) && $categories_id > 0) {
             if (!empty($upload_image_name)) {
                 $stmt = $conn->prepare("UPDATE product SET categories_id=?, name=?, image=?, short_desc=?, description=?, best_seller=?, meta_title=?, meta_desc=?, meta_keyword=?, status=? WHERE id=?");
                 $stmt->bind_param("issssisssii", $categories_id, $name, $upload_image_name, $short_desc, $description, $best_seller, $meta_title, $meta_desc, $meta_keyword, $status, $id);
+            } elseif ($remove_image) {
+                $empty_img = '';
+                $stmt = $conn->prepare("UPDATE product SET categories_id=?, name=?, image=?, short_desc=?, description=?, best_seller=?, meta_title=?, meta_desc=?, meta_keyword=?, status=? WHERE id=?");
+                $stmt->bind_param("issssisssii", $categories_id, $name, $empty_img, $short_desc, $description, $best_seller, $meta_title, $meta_desc, $meta_keyword, $status, $id);
             } else {
                 $stmt = $conn->prepare("UPDATE product SET categories_id=?, name=?, short_desc=?, description=?, best_seller=?, meta_title=?, meta_desc=?, meta_keyword=?, status=? WHERE id=?");
                 $stmt->bind_param("isssisssii", $categories_id, $name, $short_desc, $description, $best_seller, $meta_title, $meta_desc, $meta_keyword, $status, $id);
@@ -383,6 +388,8 @@ require_once 'includes/topbar.php';
                                                     'id' => $prod['id'],
                                                     'name' => $prod['name'],
                                                     'categories_id' => $prod['categories_id'],
+                                                    'has_image' => !empty($prod['image']),
+                                                    'image_url' => get_admin_image_url($prod['image']),
                                                     'status' => $prod['status'],
                                                     'short_desc_plain' => $prod['short_desc_plain'],
                                                     'features' => $prod['features'],
@@ -446,7 +453,10 @@ require_once 'includes/topbar.php';
                         </div>
                         <div class="col-md-6">
                             <label class="form-label fw-semibold">Product Image</label>
-                            <input type="file" name="product_image" class="form-control py-2" accept="image/*">
+                            <div class="d-flex align-items-center gap-2">
+                                <img id="add_prod_img_preview" src="../images/fav.svg" alt="Selected Product Image" class="d-none" style="width: 44px; height: 44px; object-fit: cover; border-radius: 8px; border: 1px solid #e2e8f0; flex-shrink: 0;">
+                                <input type="file" name="product_image" id="add_prod_image_input" class="form-control py-2" accept="image/*">
+                            </div>
                         </div>
                         <div class="col-md-6">
                             <label class="form-label fw-semibold">Status</label>
@@ -562,7 +572,14 @@ require_once 'includes/topbar.php';
                         </div>
                         <div class="col-md-6">
                             <label class="form-label fw-semibold">Replace Image (Optional)</label>
-                            <input type="file" name="product_image" class="form-control py-2" accept="image/*">
+                            <input type="hidden" name="remove_product_image" id="edit_remove_product_image" value="0">
+                            <div class="d-flex align-items-center gap-2">
+                                <div id="edit_prod_img_wrap" class="position-relative flex-shrink-0" style="width: 46px; height: 46px;">
+                                    <img id="edit_prod_img_preview" src="../images/fav.svg" alt="Current Product Image" style="width: 46px; height: 46px; object-fit: cover; border-radius: 8px; border: 1px solid #e2e8f0; display: block;">
+                                    <button type="button" id="edit_remove_img_btn" title="Remove Image" style="position: absolute; top: -6px; right: -6px; width: 18px; height: 18px; border-radius: 50%; border: none; background: #dc3545; color: #fff; font-size: 11px; line-height: 1; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer; box-shadow: 0 1px 4px rgba(0,0,0,0.25);">&times;</button>
+                                </div>
+                                <input type="file" name="product_image" id="edit_prod_image_input" class="form-control py-2" accept="image/*">
+                            </div>
                         </div>
                         <div class="col-md-6">
                             <label class="form-label fw-semibold">Status</label>
@@ -655,6 +672,21 @@ function openEditProduct(btn) {
     document.getElementById('edit_prod_name').value = prod.name || '';
     document.getElementById('edit_prod_cat').value = prod.categories_id || '';
     document.getElementById('edit_prod_status').value = prod.status !== undefined ? prod.status : '1';
+    const previewImg = document.getElementById('edit_prod_img_preview');
+    const previewWrap = document.getElementById('edit_prod_img_wrap');
+    const removeInput = document.getElementById('edit_remove_product_image');
+    if (removeInput) removeInput.value = '0';
+    if (previewImg && previewWrap) {
+        if (prod.has_image) {
+            previewImg.src = prod.image_url || '../images/fav.svg';
+            previewWrap.classList.remove('d-none');
+        } else {
+            previewImg.src = '../images/fav.svg';
+            previewWrap.classList.add('d-none');
+        }
+    }
+    const fileInput = document.getElementById('edit_prod_image_input');
+    if (fileInput) fileInput.value = '';
     document.getElementById('edit_prod_short_desc').value = prod.short_desc_plain || '';
     document.getElementById('edit_prod_desc').value = prod.desc_plain || '';
     document.getElementById('edit_prod_meta_title').value = prod.meta_title || '';
@@ -681,6 +713,40 @@ function openEditProduct(btn) {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
+    function bindImagePreview(inputId, imgId, wrapId, removeInputId) {
+        const inp = document.getElementById(inputId);
+        const img = document.getElementById(imgId);
+        const wrap = wrapId ? document.getElementById(wrapId) : null;
+        const rem = removeInputId ? document.getElementById(removeInputId) : null;
+        if (inp && img) {
+            inp.addEventListener('change', function () {
+                if (this.files && this.files[0]) {
+                    const reader = new FileReader();
+                    reader.onload = function (e) {
+                        img.src = e.target.result;
+                        img.classList.remove('d-none');
+                        if (wrap) wrap.classList.remove('d-none');
+                        if (rem) rem.value = '0';
+                    };
+                    reader.readAsDataURL(this.files[0]);
+                }
+            });
+        }
+    }
+    bindImagePreview('add_prod_image_input', 'add_prod_img_preview');
+    bindImagePreview('edit_prod_image_input', 'edit_prod_img_preview', 'edit_prod_img_wrap', 'edit_remove_product_image');
+
+    const editRemoveImgBtn = document.getElementById('edit_remove_img_btn');
+    if (editRemoveImgBtn) {
+        editRemoveImgBtn.addEventListener('click', function () {
+            const wrap = document.getElementById('edit_prod_img_wrap');
+            const rem = document.getElementById('edit_remove_product_image');
+            const inp = document.getElementById('edit_prod_image_input');
+            if (wrap) wrap.classList.add('d-none');
+            if (rem) rem.value = '1';
+            if (inp) inp.value = '';
+        });
+    }
     document.querySelectorAll('.btn-add-row').forEach(btn => {
         btn.addEventListener('click', function () {
             const container = document.getElementById(this.getAttribute('data-container'));

@@ -102,11 +102,11 @@
                                             required="required"></textarea>
                                     </div>
                                 </div>
-                                    <!-- <div class="col-md-12">
+                                    <div class="col-md-12">
                                     <div class="g-recaptcha" data-sitekey="6LddLgMoAAAAAI88KbAYQIdh8Yd0tycUxfSbrDLw">
                                     </div>
                                     <br>
-                                </div> -->
+                                </div>
                                     <div class="col-md-12">
                                         <div class="form-group text-left">
                                             <button type="submit" name="submit" id="submit"
@@ -162,7 +162,7 @@ font-size: 18px;" class="fa fa-whatsapp"></i></a>
                                 </div>
                             </div>
                             <span>Plot no. 1101/E, Sun Crane Compound, 3rd Phase, GIDC, Vapi -
-                                96195.(Gujarat)</span><br><br>
+                                396195.(Gujarat)</span><br><br>
                             <b>GST No: 24AZPPM2814C1ZL</b>
                             <h6><a href="tel:+919769060466">call now</a></h6>
                         </div>

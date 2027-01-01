@@ -1,5 +1,109 @@
 [
     {
+        "id": 38,
+        "category_id": 2,
+        "category_name": "Threads",
+        "name": "Polypropylene Multifilament Bag Closing Threads",
+        "image": "580996535_1001374689.png",
+        "status": "Active"
+    },
+    {
+        "id": 37,
+        "category_id": 2,
+        "category_name": "Threads",
+        "name": "Balaji Spun Polyester Colour Thread \u2013 300 Gram",
+        "image": "701376970_1001370395.png",
+        "status": "Active"
+    },
+    {
+        "id": 36,
+        "category_id": 2,
+        "category_name": "Threads",
+        "name": "Garlon NW-2 Bag Stitching Thread",
+        "image": "240843756_1001370235.png",
+        "status": "Active"
+    },
+    {
+        "id": 35,
+        "category_id": 1,
+        "category_name": "Bag Closer Machine",
+        "name": "DAISEN GK9-310 Portable Bag Closing Machine",
+        "image": "432665646_1001373640.png",
+        "status": "Active"
+    },
+    {
+        "id": 34,
+        "category_id": 1,
+        "category_name": "Bag Closer Machine",
+        "name": "GKY-310 Portable Bag Closing Machine",
+        "image": "545208969_1001373639.png",
+        "status": "Active"
+    },
+    {
+        "id": 33,
+        "category_id": 1,
+        "category_name": "Bag Closer Machine",
+        "name": "SARJACK GKS-500 Portable Bag Closing Machine",
+        "image": "285069643_1001373641.png",
+        "status": "Active"
+    },
+    {
+        "id": 32,
+        "category_id": 10,
+        "category_name": "Hand Sealing Machine",
+        "name": "Seapack Plastic Bag Hand Sealer \u2013 Light Blue",
+        "image": "723269753_1001371465.png",
+        "status": "Active"
+    },
+    {
+        "id": 31,
+        "category_id": 10,
+        "category_name": "Hand Sealing Machine",
+        "name": "Seapack Hand Sealing Machine \u2013 Dark Blue",
+        "image": "771900779_1001371463.png",
+        "status": "Active"
+    },
+    {
+        "id": 30,
+        "category_id": 10,
+        "category_name": "Hand Sealing Machine",
+        "name": "Sepack 12 Inch Hand Sealing Machine",
+        "image": "619070348_1001371462.png",
+        "status": "Active"
+    },
+    {
+        "id": 29,
+        "category_id": 9,
+        "category_name": "Conveyor Bag Closing System",
+        "name": "Conveyor-Based Bag Closing System",
+        "image": "982140369_1001370382.png",
+        "status": "Active"
+    },
+    {
+        "id": 28,
+        "category_id": 9,
+        "category_name": "Conveyor Bag Closing System",
+        "name": "Industrial Bag Closer Machine with Conveyor",
+        "image": "240853581_1001370381.png",
+        "status": "Active"
+    },
+    {
+        "id": 27,
+        "category_id": 9,
+        "category_name": "Conveyor Bag Closing System",
+        "name": "High-Speed Bag Closing Machine with Conveyor",
+        "image": "279418345_1001370380.png",
+        "status": "Active"
+    },
+    {
+        "id": 26,
+        "category_id": 9,
+        "category_name": "Conveyor Bag Closing System",
+        "name": "Bag Closer Machine with Conveyor",
+        "image": "312191693_1001370378.png",
+        "status": "Active"
+    },
+    {
         "id": 25,
         "category_id": 2,
         "category_name": "Threads",
@@ -52,7 +156,7 @@
         "category_id": 3,
         "category_name": "Armstitch Machine",
         "name": "502 HD\/JHD Armstitch Sewing Machine",
-        "image": "882541232_502-HD-Armstrong-Sewing-Machine.jpg",
+        "image": "957420200_580381732_502-HD-Armstrong-Sewing-Machine.jpg",
         "status": "Active"
     },
     {
@@ -180,7 +284,7 @@
         "category_id": 1,
         "category_name": "Bag Closer Machine",
         "name": "LPI DE DA Bag Closer Double Stitch Machine",
-        "image": "481739561_LPI-DA-Bag-Closer-Machine.jpg",
+        "image": "229021700_481739561_LPI-DA-Bag-Closer-Machine.jpg",
         "status": "Active"
     }
 ]

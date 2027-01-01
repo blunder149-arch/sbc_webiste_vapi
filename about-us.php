@@ -31,7 +31,7 @@
                 <div class="col-lg-6 col-sm-12">
                     <!-- cmt_single_image-wrapper -->
                     <div class="cmt_single_image-wrapper">
-                        <img class="img-fluid" src="images/a-img/single-img-one.jpg" alt="" />
+                        <img class="img-fluid" loading="lazy" src="images/a-img/single-img-one.jpg" alt="Shree Balaji Corporation - Bag Closer Machine Supplier in Vapi" />
                     </div>
                     <!-- cmt_single_image-wrapper end -->
                 </div>
@@ -171,7 +171,7 @@
 							<div class="featured-imagebox style2">
 								<!-- featured-thumbnail -->
 								<div class="featured-thumbnail">
-									<img class="img-fluid" src="images/a-img/threalon-logo.jpg" alt="Threalon-logo" />
+									<img class="img-fluid" loading="lazy" src="images/a-img/threalon-logo.jpg" alt="Threadlon Threads" />
 									<div class=""><!-- cmt-box-view-overlay --></div>
 									<!-- featured-thumbnail end-->
 								</div>
@@ -189,7 +189,7 @@
 							<div class="featured-imagebox style2">
 								<!-- featured-thumbnail -->
 								<div class="featured-thumbnail">
-									<img class="img-fluid" src="images/a-img/revo-logo.jpg" alt="revo-logo" />
+									<img class="img-fluid" loading="lazy" src="images/a-img/revo-logo.jpg" alt="Revo Bag Closer Machine" />
 									<div class=""><!-- cmt-box-view-overlay --></div>
 									<!-- featured-thumbnail end-->
 								</div>
@@ -207,7 +207,7 @@
 							<div class="featured-imagebox style2">
 								<!-- featured-thumbnail -->
 								<div class="featured-thumbnail">
-									<img class="img-fluid" src="images/a-img/lpi-logo.jpg" alt="LPI-logo" />
+									<img class="img-fluid" loading="lazy" src="images/a-img/lpi-logo.jpg" alt="LPI Bag Closer Machine" />
 									<div class=""><!-- cmt-box-view-overlay --></div>
 									<!-- featured-thumbnail end-->
 								</div>
@@ -225,7 +225,7 @@
 							<div class="featured-imagebox style2">
 								<!-- featured-thumbnail -->
 								<div class="featured-thumbnail">
-									<img class="img-fluid" src="images/a-img/grlon-logo.jpg" alt="image" />
+									<img class="img-fluid" loading="lazy" src="images/a-img/grlon-logo.jpg" alt="Garlon Bag Stitching Threads" />
 									<div class=""><!-- cmt-box-view-overlay --></div>
 									<!-- featured-thumbnail end-->
 								</div>
